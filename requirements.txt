@@ -1,0 +1,8 @@
+openai
+langchain
+gradio
+pillow
+jupyter
+matplotlib
+numpy
+pandas
